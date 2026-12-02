@@ -1,24 +1,23 @@
-# Youssef Mohammed — Portfolio
+# Graphic Design Portfolio
 
-Graphic design portfolio: posters, stories, social posts, artworks, 3D, photography and brand work.
-Live at https://yusfmohamed.github.io/portfolio/
+A personal portfolio website showcasing my journey as a Graphic Designer, featuring selected creative projects, visual identities, posters, social media designs, and collaborations.
 
-## Structure
+This project represents my creative journey alongside my Software Engineering studies, highlighting my passion for visual storytelling and digital design.
 
-| File | Purpose |
-| --- | --- |
-| `index.html` | All pages in one file. Each collection is a `<section class="view" id="view-NAME">`. |
-| `style.css` | Light theme, layout, responsive rules. |
-| `app.js` | Page switching (`#/posters`, `#/3d`, ...), mobile menu, work filter, image viewer. |
-| `img/` | Optimized WebP images. `NAME-thumb.webp` (grid) and `NAME.webp` (large view). |
+**Live Website:** [youssefmohamedportfolio.vercel.app](https://youssefmohamedportfolio.vercel.app/)
 
-## Adding a new image
+## About
 
-1. Export two WebP files into the right `img/<collection>/` folder:
-   - `my-piece-thumb.webp` — about 720px on the long edge
-   - `my-piece.webp` — about 1800px on the long edge
-   Use lowercase names with hyphens, no spaces.
-2. In `index.html`, copy an existing `<li>` block inside that collection and change the file names,
-   `width`/`height` (the real pixel size of the thumb), `alt`, and `data-caption`.
+Built to present my graphic design experience, creative work, and collaborations in one place.
 
-Keep images under about 300 KB (thumb) and 1.5 MB (large) so the site stays fast.
+## Tech Stack
+
+- HTML
+- CSS
+- JavaScript
+
+## Author
+
+**Youssef Mohamed**
+
+[GitHub](https://github.com/yusfmohamed) · [LinkedIn](https://linkedin.com/in/yusfmohamed) · [Portfolio](https://youssefmohamedportfolio.vercel.app/)
