@@ -35,35 +35,43 @@
   menuBtn.addEventListener('click', function () { setMenu(menu.hidden); });
   document.getElementById('menu-close').addEventListener('click', function () { setMenu(false); });
 
-  /* ───── typing animation for the hero role ───── */
-  var tws = document.querySelectorAll('.tw');
+  /* ───── typed page titles ───── */
   var typeRun = 0;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  function startTyping() {
-    if (reduce || !tws.length) return;
+  function typeTitle(h) {
     var run = ++typeRun;
-    var line = 0;
-    Array.prototype.forEach.call(tws, function (el) { el.textContent = ''; el.classList.remove('typing'); });
-
-    function nextLine() {
-      if (run !== typeRun || line >= tws.length) return;
-      var el = tws[line];
-      var text = el.getAttribute('data-text');
-      var n = 0;
-      el.classList.add('typing');
-      (function tick() {
-        if (run !== typeRun) return;
-        n += 1;
-        el.textContent = text.slice(0, n);
-        if (n < text.length) { setTimeout(tick, 75); return; }
-        if (line < tws.length - 1) el.classList.remove('typing');   // cursor stays on the last line
-        line += 1;
-        setTimeout(nextLine, 400);
-      })();
-    }
-    setTimeout(nextLine, 500);
+    var text = h.getAttribute('data-type') || h.textContent.trim();
+    h.setAttribute('data-type', text);
+    h.setAttribute('aria-label', text);
+    if (reduce) return;
+    var done = document.createElement('span');
+    var rest = document.createElement('span');   // hidden, keeps the layout still
+    done.className = 'typed'; rest.className = 'untyped';
+    done.setAttribute('aria-hidden', 'true'); rest.setAttribute('aria-hidden', 'true');
+    h.textContent = '';
+    h.appendChild(done); h.appendChild(rest);
+    var n = 0;
+    (function tick() {
+      if (run !== typeRun) return;
+      done.textContent = text.slice(0, n);
+      rest.textContent = text.slice(n);
+      if (n++ < text.length) setTimeout(tick, n === 1 ? 250 : 70);
+    })();
   }
+
+  /* ───── images: placeholder until loaded, then fade in ───── */
+  function ready(img) {
+    img.classList.add('loaded');
+    var fig = img.closest('.fig');
+    if (fig) fig.classList.add('done');
+  }
+  ['load', 'error'].forEach(function (type) {
+    document.addEventListener(type, function (e) { if (e.target.tagName === 'IMG') ready(e.target); }, true);
+  });
+  Array.prototype.forEach.call(document.images, function (img) {
+    if (img.complete && img.getAttribute('src')) ready(img);
+  });
 
   /* ───── router ───── */
   function slug() {
@@ -83,10 +91,13 @@
       else a.removeAttribute('aria-current');
     });
 
+    body.classList.toggle('dev', s === 'dev');
     setMenu(false);
     closeLightbox(true);
     window.scrollTo(0, 0);
-    if (s === 'home') startTyping();
+    typeRun++;
+    var title = view.querySelector('h1[data-type]');
+    if (title) typeTitle(title);
     if (!first) { var h1 = view.querySelector('h1'); if (h1) h1.focus({ preventScroll: true }); }
     first = false;
   }
@@ -127,7 +138,15 @@
     idx = (i + items.length) % items.length;
     var a = items[idx];
     lbImg.alt = a.getAttribute('data-caption') || '';
-    lbImg.src = a.getAttribute('href');
+    var src = a.getAttribute('href');
+    if (lbImg.getAttribute('src') !== src) {
+      lbImg.parentElement.classList.add('loading');
+      lbImg.onload = lbImg.onerror = function () { lbImg.parentElement.classList.remove('loading'); };
+      lbImg.src = src;
+    }
+    if (items.length > 1) [1, -1].forEach(function (d) {   // fetch neighbours early
+      new Image().src = items[(idx + d + items.length) % items.length].getAttribute('href');
+    });
     lbCap.textContent = a.getAttribute('data-caption') || '';
     lbCount.textContent = (idx + 1) + ' / ' + items.length;
   }
@@ -181,6 +200,16 @@
     Array.prototype.forEach.call(reveals, function (el) { io.observe(el); });
   } else {
     Array.prototype.forEach.call(reveals, function (el) { el.classList.add('in'); });
+  }
+
+  /* start loading pictures well before they scroll into view */
+  if ('IntersectionObserver' in window) {
+    var early = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.loading = 'eager'; early.unobserve(en.target); }
+      });
+    }, { rootMargin: '1200px 0px' });
+    Array.prototype.forEach.call(document.querySelectorAll('img[loading="lazy"]'), function (img) { early.observe(img); });
   }
 
   var year = document.getElementById('year');

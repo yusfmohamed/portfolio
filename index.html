@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Youssef Mohamed — Graphic Designer &amp; Software Engineer</title>
+    <title>Youssef Mohamed — Graphic Designer, Photographer &amp; Software Engineer</title>
     <meta
       name="description"
       content="Portfolio of Youssef Mohamed, a graphic designer and software engineer: posters, social content, 3D visuals, photography and brand work for artists and labels.">
@@ -11,7 +11,7 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="canonical" href="https://youssefmohamedportfolio.vercel.app/">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Youssef Mohamed — Graphic Designer &amp; Software Engineer">
+    <meta property="og:title" content="Youssef Mohamed — Graphic Designer, Photographer &amp; Software Engineer">
     <meta
       property="og:description"
       content="Graphic design, software engineering, posters, social content, 3D visuals and photography.">
@@ -23,7 +23,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap"
       rel="stylesheet">
     <script>
       try {
@@ -149,6 +149,9 @@
       <nav class="menu-main" aria-label="Main">
         <a href="#/" data-nav="home">Home</a>
         <a href="#/work" data-nav="work">Projects</a>
+        <a href="#/design">Graphic Designer</a>
+        <a href="#/photography">Photographer</a>
+        <a href="#/dev">Software Engineer</a>
         <a href="#/about" data-nav="about">About</a>
         <a href="#/contact" data-nav="contact">Contact</a>
       </nav>
@@ -172,84 +175,21 @@
       <section
         class="view"
         id="view-home"
-        data-title="Youssef Mohamed — Graphic Designer &amp; Software Engineer"
+        data-title="Youssef Mohamed — Graphic Designer, Photographer &amp; Software Engineer"
         aria-label="Home">
         <div class="wrap hero">
           <div class="hero-center">
             <div class="hero-panel">
-              <img src="img/bw.png" alt="" fetchpriority="high" decoding="async">
+              <img loading="lazy" decoding="async" src="img/bw.png" width="2928" height="4032" alt="" fetchpriority="high" decoding="async">
             </div>
             <h1 id="h-home" tabindex="-1"><span>Youssef</span><span>Mohamed</span></h1>
           </div>
-          <div class="hero-foot">
-            <p class="role">
-              <span class="sr">Graphic Designer, Software Engineer</span>
-              <span class="tw" aria-hidden="true" data-text="Graphic Designer">Graphic Designer</span>
-              <span class="tw" aria-hidden="true" data-text="Software Engineer">Software Engineer</span>
-            </p>
-          </div>
-          <div class="intro">
-            <span></span>
-            <div>
-              <p>
-                Graphic Design Projects, Merchandise design, music branding, poster art, 3D design and photography — seven years of
-                turning sound and culture into pictures people remember.
-              </p>
-              <ul class="tools" aria-label="Tools">
-                <li>Photoshop</li>
-                <li>Illustrator</li>
-                <li>Figma</li>
-                <li>Premiere Pro</li>
-                <li>After Effects</li>
-                <li>Blender</li>
-                <li>Resolume Arena</li>
-                <li>Photography</li>
-              </ul>
-            </div>
-          </div>
-          <div class="sec-head">
-            <h2>Selected work</h2>
-            <a class="more" href="#/work">See all 12 →</a>
-          </div>
-          <div class="tiles four">
-            <a class="tile" href="#/posters">
-              <div class="fig">
-                <img
-                  src="assets/cairoke_poster.jpg"
-                  alt="Official Posters cover"
-                  loading="lazy"
-                  decoding="async">
-              </div>
-              <div class="tile-t"><span>Official Posters</span><small>4 posters</small></div>
-            </a>
-            <a class="tile" href="#/stories">
-              <div class="fig">
-                <img
-                  src="img/stories/husayen_story.jpg"
-                  alt="Official Stories cover"
-                  loading="lazy"
-                  decoding="async">
-              </div>
-              <div class="tile-t"><span>Official Stories</span><small>4 stories</small></div>
-            </a>
-            <a class="tile" href="#/3d">
-              <div class="fig">
-                <img
-                  src="assets/3D/Render1.png"
-                  alt="3D Projects cover"
-                  loading="lazy"
-                  decoding="async">
-              </div>
-              <div class="tile-t"><span>3D Projects</span><small>4 projects</small></div>
-            </a>
-            <a class="tile" href="#/seniors">
-              <div class="fig contain">
-                <img src="img/seniors/polo.png" alt="Seniors Kits cover" loading="lazy" decoding="async">
-              </div>
-              <div class="tile-t"><span>Seniors Kits</span><small>13 designs</small></div>
-            </a>
-          </div>
-          <div class="connect reveal">
+          <nav class="roles" aria-label="Choose what to see">
+            <a href="#/design"><strong>Graphic Designer</strong><span>Posters, identity, merch, 3D →</span></a>
+            <a href="#/photography"><strong>Photographer</strong><span>Photography &amp; editing →</span></a>
+            <a href="#/dev"><strong>Software Engineer</strong><span>&gt;_ GitHub projects →</span></a>
+          </nav>
+          <div class="connect">
             <h2>Find me online</h2>
             <div class="connect-grid">
               <a href="https://linkedin.com/in/yusfmohamed" target="_blank" rel="noopener">
@@ -284,6 +224,75 @@
           </div>
         </div>
       </section>
+      <section class="view" id="view-design" data-title="Graphic Designer" aria-labelledby="h-design">
+        <div class="wrap">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span>/</span><span>Graphic Designer</span></nav>
+          <header class="view-head">
+            <h1 id="h-design" tabindex="-1" data-type>Graphic Designer</h1>
+          </header>
+          <div class="intro">
+            <span></span>
+            <div>
+              <p>
+                Graphic Design Projects, Merchandise design, music branding, poster art, 3D design and photography — seven years of
+                turning sound and culture into pictures people remember.
+              </p>
+              <ul class="tools" aria-label="Tools">
+                <li>Photoshop</li>
+                <li>Illustrator</li>
+                <li>Figma</li>
+                <li>Premiere Pro</li>
+                <li>After Effects</li>
+                <li>Blender</li>
+                <li>Resolume Arena</li>
+                <li>Photography</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sec-head">
+            <h2>Selected work</h2>
+            <a class="more" href="#/work">See all 12 →</a>
+          </div>
+          <div class="tiles four">
+            <a class="tile" href="#/posters">
+              <div class="fig">
+                <img
+                  src="assets/cairoke_poster.jpg" width="1080" height="1080"
+                  alt="Official Posters cover"
+                  loading="lazy"
+                  decoding="async">
+              </div>
+              <div class="tile-t"><span>Official Posters</span><small>4 posters</small></div>
+            </a>
+            <a class="tile" href="#/stories">
+              <div class="fig">
+                <img
+                  src="img/stories/husayen_story.jpg" width="1080" height="1920"
+                  alt="Official Stories cover"
+                  loading="lazy"
+                  decoding="async">
+              </div>
+              <div class="tile-t"><span>Official Stories</span><small>4 stories</small></div>
+            </a>
+            <a class="tile" href="#/3d">
+              <div class="fig">
+                <img
+                  src="assets/3D/Render1.png" width="1080" height="1920"
+                  alt="3D Projects cover"
+                  loading="lazy"
+                  decoding="async">
+              </div>
+              <div class="tile-t"><span>3D Projects</span><small>4 projects</small></div>
+            </a>
+            <a class="tile" href="#/seniors">
+              <div class="fig contain">
+                <img src="img/seniors/polo.png" width="4780" height="2692" alt="Seniors Kits cover" loading="lazy" decoding="async">
+              </div>
+              <div class="tile-t"><span>Seniors Kits</span><small>13 designs</small></div>
+            </a>
+          </div>
+          </div>
+      </section>
       <section class="view" id="view-work" data-title="Projects" aria-labelledby="h-work">
         <div class="wrap">
           <header class="view-head">
@@ -305,7 +314,7 @@
               <a class="tile" href="#/brands">
                 <div class="fig contain">
                   <img
-                    src="img/brands/im-rubiks-thumb.webp"
+                    src="img/brands/im-rubiks.webp" width="1500" height="1500"
                     alt="Work Experience cover"
                     loading="lazy"
                     decoding="async">
@@ -317,7 +326,7 @@
               <a class="tile" href="#/posters">
                 <div class="fig">
                   <img
-                    src="assets/cairoke_poster.jpg"
+                    src="assets/cairoke_poster.jpg" width="1080" height="1080"
                     alt="Official Posters cover"
                     loading="lazy"
                     decoding="async">
@@ -329,7 +338,7 @@
               <a class="tile" href="#/stories">
                 <div class="fig">
                   <img
-                    src="img/stories/husayen_story.jpg"
+                    src="img/stories/husayen_story.jpg" width="1080" height="1920"
                     alt="Official Stories cover"
                     loading="lazy"
                     decoding="async">
@@ -340,7 +349,7 @@
             <div class="tile-wrap" data-tab="client">
               <a class="tile" href="#/social">
                 <div class="fig">
-                  <img src="img/social/01.png" alt="Social Media Posts cover" loading="lazy" decoding="async">
+                  <img src="img/social/01.png" width="4500" height="8000" alt="Social Media Posts cover" loading="lazy" decoding="async">
                 </div>
                 <div class="tile-t"><span>Social Media Posts</span><small>3 posts</small></div>
               </a>
@@ -349,7 +358,7 @@
               <a class="tile" href="#/artworks">
                 <div class="fig">
                   <img
-                    src="assets/artworks/artwork3.jpg"
+                    src="assets/artworks/artwork3.jpg" width="3000" height="3000"
                     alt="Official Artworks cover"
                     loading="lazy"
                     decoding="async">
@@ -361,7 +370,7 @@
               <a class="tile" href="#/seniors">
                 <div class="fig contain">
                   <img
-                    src="img/seniors/polo.png"
+                    src="img/seniors/polo.png" width="4780" height="2692"
                     alt="Seniors Kits cover"
                     loading="lazy"
                     decoding="async">
@@ -373,7 +382,7 @@
               <a class="tile" href="#/collab">
                 <div class="fig">
                   <img
-                    src="img/collab/snitch-thumb.webp"
+                    src="img/collab/snitch.webp" width="1800" height="1013"
                     alt="Collaborations cover"
                     loading="lazy"
                     decoding="async">
@@ -384,7 +393,7 @@
             <div class="tile-wrap" data-tab="motion">
               <a class="tile" href="#/3d">
                 <div class="fig">
-                  <img src="img/3d/Render1.png" alt="3D Projects cover" loading="lazy" decoding="async">
+                  <img src="img/3d/Render1.png" width="1080" height="1920" alt="3D Projects cover" loading="lazy" decoding="async">
                 </div>
                 <div class="tile-t"><span>3D Projects</span><small>4 projects</small></div>
               </a>
@@ -393,7 +402,7 @@
               <a class="tile" href="#/backscreen">
                 <div class="fig">
                   <img
-                    src="assets/3D/visual.png"
+                    src="assets/3D/visual.png" width="1920" height="1080"
                     alt="Visuals Backscreen cover"
                     loading="lazy"
                     decoding="async">
@@ -405,7 +414,7 @@
               <a class="tile" href="#/exhibitions">
                 <div class="fig">
                   <img
-                    src="img/exhibitions/exhibition-01-thumb.webp"
+                    src="assets/exhibition/exhibition1.jpg" width="750" height="858"
                     alt="Exhibitions cover"
                     loading="lazy"
                     decoding="async">
@@ -417,7 +426,7 @@
               <a class="tile" href="#/photography">
                 <div class="fig">
                   <img
-                    src="img/photography/01.jpeg"
+                    src="img/photography/01.jpeg" width="888" height="1600"
                     alt="Photography &amp; Editing cover"
                     loading="lazy"
                     decoding="async">
@@ -428,7 +437,7 @@
             <div class="tile-wrap" data-tab="personal">
               <a class="tile" href="#/my-artworks">
                 <div class="fig">
-                  <img src="img/my-artworks/art-07.webp" alt="My Artworks cover" loading="lazy" decoding="async">
+                  <img src="img/my-artworks/art-07.webp" width="1439" height="1800" alt="My Artworks cover" loading="lazy" decoding="async">
                 </div>
                 <div class="tile-t"><span>My Artworks</span><small>11 artworks</small></div>
               </a>
@@ -442,7 +451,7 @@
             <h1 id="h-about" tabindex="-1">About</h1>
           </header>
           <p class="about-text">
-            Graphic Designer &amp; Software Engineering student at the Egyptian Chinese University.
+            Graphic Designer, Photographer &amp; Software Engineering student at the Egyptian Chinese University.
             7+ years of hands-on experience in Adobe Photoshop, Illustrator, and a wide range of creative tools.
             Passionate about visual identity, merchandise design, music branding, poster art, 3D design, and photography.
           </p>
@@ -455,7 +464,7 @@
             <li>Blender</li>
             <li>Resolume Arena</li>
             <li>Photography</li>
-            <li>6 Years Exp.</li>
+            <li>7+ Years Exp.</li>
           </ul>
           <h2 class="stack-title">Tech stack</h2>
           <div class="stack">
@@ -510,11 +519,11 @@
               <div class="fig sq contain">
                 <a
                   class="lb"
-                  href="img/brands/sout-sharq-thumb.webp"
+                  href="img/brands/sout-sharq.webp"
                   data-caption="Sout Sharq"
                   aria-label="View larger: Sout Sharq">
                   <img
-                    src="img/brands/sout-sharq-thumb.webp"
+                    src="img/brands/sout-sharq.webp" width="1800" height="1200"
                     alt="Sout Sharq"
                     loading="lazy"
                     decoding="async">
@@ -530,7 +539,7 @@
                   data-caption="Mtown Studios"
                   aria-label="View larger: Mtown Studios">
                   <img
-                    src="img/brands/mtown-studios-thumb.webp"
+                    src="img/brands/mtown-studios-thumb.webp" width="200" height="200"
                     alt="Mtown Studios"
                     loading="lazy"
                     decoding="async">
@@ -542,10 +551,10 @@
               <div class="fig sq contain">
                 <a
                   class="lb"
-                  href="img/brands/im-rubiks-thumb.webp"
+                  href="img/brands/im-rubiks.webp"
                   data-caption="IM Rubiks"
                   aria-label="View larger: IM Rubiks">
-                  <img src="img/brands/im-rubiks-thumb.webp" alt="IM Rubiks" loading="lazy" decoding="async">
+                  <img src="img/brands/im-rubiks.webp" width="1500" height="1500" alt="IM Rubiks" loading="lazy" decoding="async">
                 </a>
               </div>
               <p class="cap"><strong>IM Rubiks</strong><span>2024 – 2025</span></p>
@@ -554,10 +563,10 @@
               <div class="fig sq contain">
                 <a
                   class="lb"
-                  href="img/brands/olyve-thumb.webp"
+                  href="img/brands/olyve.webp"
                   data-caption="OLYVE"
                   aria-label="View larger: OLYVE">
-                  <img src="img/brands/olyve-thumb.webp" alt="OLYVE" loading="lazy" decoding="async">
+                  <img src="img/brands/olyve.webp" width="1800" height="1575" alt="OLYVE" loading="lazy" decoding="async">
                 </a>
               </div>
               <p class="cap"><strong>OLYVE</strong><span>2025 – 2026</span></p>
@@ -569,7 +578,7 @@
                   href="img/brands/buscar.webp.webp"
                   data-caption="Buscar Brand"
                   aria-label="View larger: Buscar Brand">
-                  <img src="img/brands/buscar.webp.webp" alt="Buscar Brand" loading="lazy" decoding="async">
+                  <img src="img/brands/buscar.webp.webp" width="750" height="750" alt="Buscar Brand" loading="lazy" decoding="async">
                 </a>
               </div>
               <p class="cap"><strong>Buscar Brand</strong><span>Freelancing</span></p>
@@ -581,7 +590,7 @@
                   href="img/brands/mga.png"
                   data-caption="MGA Events"
                   aria-label="View larger: MGA Events">
-                  <img src="img/brands/mga.png" alt="MGA Events" loading="lazy" decoding="async">
+                  <img src="img/brands/mga.png" width="1500" height="1500" alt="MGA Events" loading="lazy" decoding="async">
                 </a>
               </div>
               <p class="cap"><strong>MGA Events</strong><span>2026 – Present</span></p>
@@ -613,11 +622,11 @@
               <div class="fig sq">
                 <a
                   class="lb"
-                  href="img/posters/cairoke-thumb.webp"
+                  href="assets/cairoke_poster.jpg"
                   data-caption="Cairoke poster"
                   aria-label="View larger: Cairoke poster">
                   <img
-                    src="img/posters/cairoke-thumb.webp"
+                    src="assets/cairoke_poster.jpg" width="1080" height="1080"
                     alt="Cairoke poster"
                     loading="lazy"
                     decoding="async">
@@ -628,10 +637,10 @@
               <div class="fig sq">
                 <a
                   class="lb"
-                  href="img/posters/mtown-thumb.webp"
+                  href="img/posters/mtown.webp"
                   data-caption="M-Town poster"
                   aria-label="View larger: M-Town poster">
-                  <img src="img/posters/mtown-thumb.webp" alt="M-Town poster" loading="lazy" decoding="async">
+                  <img src="img/posters/mtown.webp" width="1800" height="1800" alt="M-Town poster" loading="lazy" decoding="async">
                 </a>
               </div>
             </li>
@@ -639,11 +648,11 @@
               <div class="fig sq">
                 <a
                   class="lb"
-                  href="img/posters/husayen-thumb.webp"
+                  href="img/posters/husayen.webp"
                   data-caption="Husayen poster"
                   aria-label="View larger: Husayen poster">
                   <img
-                    src="img/posters/husayen-thumb.webp"
+                    src="img/posters/husayen.webp" width="1500" height="1500"
                     alt="Husayen poster"
                     loading="lazy"
                     decoding="async">
@@ -654,11 +663,11 @@
               <div class="fig sq">
                 <a
                   class="lb"
-                  href="img/posters/young-amr-thumb.webp"
+                  href="img/posters/young-amr.webp"
                   data-caption="Young Amr poster"
                   aria-label="View larger: Young Amr poster">
                   <img
-                    src="img/posters/young-amr-thumb.webp"
+                    src="img/posters/young-amr.webp" width="1800" height="1800"
                     alt="Young Amr poster"
                     loading="lazy"
                     decoding="async">
@@ -695,7 +704,7 @@
                   data-caption="Cairoke story"
                   aria-label="View larger: Cairoke story">
                   <img
-                    src="img/stories/cairoke_story.png"
+                    src="img/stories/cairoke_story.png" width="1080" height="1920"
                     alt="Cairoke story"
                     loading="lazy"
                     decoding="async">
@@ -709,7 +718,7 @@
                   href="img/stories/story_poster.jpg"
                   data-caption="Story poster"
                   aria-label="View larger: Story poster">
-                  <img src="img/stories/story_poster.jpg" alt="Story poster" loading="lazy" decoding="async">
+                  <img src="img/stories/story_poster.jpg" width="1080" height="1920" alt="Story poster" loading="lazy" decoding="async">
                 </a>
               </div>
             </li>
@@ -721,7 +730,7 @@
                   data-caption="Husayen story"
                   aria-label="View larger: Husayen story">
                   <img
-                    src="img/stories/husayen_story.jpg"
+                    src="img/stories/husayen_story.jpg" width="1080" height="1920"
                     alt="Husayen story"
                     loading="lazy"
                     decoding="async">
@@ -736,7 +745,7 @@
                   data-caption="Young Amr story"
                   aria-label="View larger: Young Amr story">
                   <img
-                    src="img/stories/young_amr_story.jpg"
+                    src="img/stories/young_amr_story.jpg" width="1080" height="1920"
                     alt="Young Amr story"
                     loading="lazy"
                     decoding="async">
@@ -774,7 +783,7 @@
                   href="img/social/01.png"
                   data-caption="Post 01"
                   aria-label="View larger: Post 01">
-                  <img src="img/social/01.png" alt="Post 01" loading="lazy" decoding="async">
+                  <img src="img/social/01.png" width="4500" height="8000" alt="Post 01" loading="lazy" decoding="async">
                 </a>
               </div>
             </li>
@@ -785,7 +794,7 @@
                   href="img/social/02.png"
                   data-caption="Post 02"
                   aria-label="View larger: Post 02">
-                  <img src="img/social/02.png" alt="Post 02" loading="lazy" decoding="async">
+                  <img src="img/social/02.png" width="1080" height="1920" alt="Post 02" loading="lazy" decoding="async">
                 </a>
               </div>
             </li>
@@ -796,7 +805,7 @@
                   href="img/social/03.jpg"
                   data-caption="Post 03"
                   aria-label="View larger: Post 03">
-                  <img src="img/social/03.jpg" alt="Post 03" loading="lazy" decoding="async">
+                  <img src="img/social/03.jpg" width="1080" height="1920" alt="Post 03" loading="lazy" decoding="async">
                 </a>
               </div>
             </li>
@@ -826,11 +835,11 @@
               <div class="fig sq">
                 <a
                   class="lb"
-                  href="img/artworks/artwork-01-thumb.webp"
+                  href="assets/artworks/artwork1.jpg"
                   data-caption="Official artwork 1"
                   aria-label="View larger: Official artwork 1">
                   <img
-                    src="img/artworks/artwork-01-thumb.webp"
+                    src="assets/artworks/artwork1.jpg" width="3000" height="3000"
                     alt="Official artwork 1"
                     loading="lazy"
                     decoding="async">
@@ -841,11 +850,11 @@
               <div class="fig sq">
                 <a
                   class="lb"
-                  href="img/artworks/artwork-02-thumb.webp"
+                  href="assets/artworks/artwork2.jpg"
                   data-caption="Official artwork 2"
                   aria-label="View larger: Official artwork 2">
                   <img
-                    src="img/artworks/artwork-02-thumb.webp"
+                    src="assets/artworks/artwork2.jpg" width="3000" height="3000"
                     alt="Official artwork 2"
                     loading="lazy"
                     decoding="async">
@@ -856,11 +865,11 @@
               <div class="fig sq">
                 <a
                   class="lb"
-                  href="img/artworks/artwork-03-thumb.webp"
+                  href="assets/artworks/artwork3.jpg"
                   data-caption="Official artwork 3"
                   aria-label="View larger: Official artwork 3">
                   <img
-                    src="img/artworks/artwork-03-thumb.webp"
+                    src="assets/artworks/artwork3.jpg" width="3000" height="3000"
                     alt="Official artwork 3"
                     loading="lazy"
                     decoding="async">
@@ -871,11 +880,11 @@
               <div class="fig sq">
                 <a
                   class="lb"
-                  href="img/artworks/artwork-04-thumb.webp"
+                  href="assets/artworks/artwork4.jpg"
                   data-caption="Official artwork 4"
                   aria-label="View larger: Official artwork 4">
                   <img
-                    src="img/artworks/artwork-04-thumb.webp"
+                    src="assets/artworks/artwork4.jpg" width="1500" height="1500"
                     alt="Official artwork 4"
                     loading="lazy"
                     decoding="async">
@@ -886,11 +895,11 @@
               <div class="fig sq">
                 <a
                   class="lb"
-                  href="img/artworks/artwork-07-thumb.webp"
+                  href="assets/artworks/artwork7.jpeg"
                   data-caption="Official artwork 5"
                   aria-label="View larger: Official artwork 5">
                   <img
-                    src="img/artworks/artwork-07-thumb.webp"
+                    src="assets/artworks/artwork7.jpeg" width="3000" height="3000"
                     alt="Official artwork 5"
                     loading="lazy"
                     decoding="async">
@@ -901,11 +910,11 @@
               <div class="fig sq">
                 <a
                   class="lb"
-                  href="img/artworks/artwork-08-thumb.webp"
+                  href="assets/artworks/artwork8.jpg"
                   data-caption="Official artwork 6"
                   aria-label="View larger: Official artwork 6">
                   <img
-                    src="img/artworks/artwork-08-thumb.webp"
+                    src="assets/artworks/artwork8.jpg" width="3000" height="3000"
                     alt="Official artwork 6"
                     loading="lazy"
                     decoding="async">
@@ -943,7 +952,7 @@
                   data-caption="Seniors kit — T-shirt front"
                   aria-label="View larger: Seniors kit — T-shirt front">
                   <img
-                    src="img/seniors/Front-SIS.png"
+                    src="img/seniors/Front-SIS.png" width="2342" height="2692"
                     alt="Seniors kit — T-shirt front"
                     loading="lazy"
                     decoding="async">
@@ -962,7 +971,7 @@
                   data-caption="Seniors kit — T-shirt back"
                   aria-label="View larger: Seniors kit — T-shirt back">
                   <img
-                    src="img/seniors/Back-SIS.png"
+                    src="img/seniors/Back-SIS.png" width="2342" height="2692"
                     alt="Seniors kit — T-shirt back"
                     loading="lazy"
                     decoding="async">
@@ -981,7 +990,7 @@
                   data-caption="Seniors kit design 01"
                   aria-label="View larger: Seniors kit design 01">
                   <img
-                    src="img/seniors/FrontALS.jpg"
+                    src="img/seniors/FrontALS.jpg" width="4000" height="4000"
                     alt="Seniors kit design 01"
                     loading="lazy"
                     decoding="async">
@@ -996,7 +1005,7 @@
                   data-caption="Seniors kit design 02"
                   aria-label="View larger: Seniors kit design 02">
                   <img
-                    src="img/seniors/BackALS.jpg"
+                    src="img/seniors/BackALS.jpg" width="4000" height="4000"
                     alt="Seniors kit design 02"
                     loading="lazy"
                     decoding="async">
@@ -1011,7 +1020,7 @@
                   data-caption="Seniors kit design 03"
                   aria-label="View larger: Seniors kit design 03">
                   <img
-                    src="img/seniors/JerseyALS.jpg"
+                    src="img/seniors/JerseyALS.jpg" width="6850" height="3543"
                     alt="Seniors kit design 03"
                     loading="lazy"
                     decoding="async">
@@ -1026,7 +1035,7 @@
                   data-caption="Seniors kit design 04"
                   aria-label="View larger: Seniors kit design 04">
                   <img
-                    src="img/seniors/FrontGLS.jpg"
+                    src="img/seniors/FrontGLS.jpg" width="4000" height="4000"
                     alt="Seniors kit design 04"
                     loading="lazy"
                     decoding="async">
@@ -1041,7 +1050,7 @@
                   data-caption="Seniors kit design 05"
                   aria-label="View larger: Seniors kit design 05">
                   <img
-                    src="img/seniors/BackGLS.jpg"
+                    src="img/seniors/BackGLS.jpg" width="4000" height="4000"
                     alt="Seniors kit design 05"
                     loading="lazy"
                     decoding="async">
@@ -1056,7 +1065,7 @@
                   data-caption="Seniors kit design 07"
                   aria-label="View larger: Seniors kit design 07">
                   <img
-                    src="img/seniors/Jersey-BUC.png"
+                    src="img/seniors/Jersey-BUC.png" width="6850" height="3543"
                     alt="Seniors kit design 07"
                     loading="lazy"
                     decoding="async">
@@ -1071,7 +1080,7 @@
                   data-caption="Seniors kit design 08"
                   aria-label="View larger: Seniors kit design 08">
                   <img
-                    src="img/seniors/FrontMEIS.jpg"
+                    src="img/seniors/FrontMEIS.jpg" width="4000" height="4000"
                     alt="Seniors kit design 08"
                     loading="lazy"
                     decoding="async">
@@ -1086,7 +1095,7 @@
                   data-caption="Seniors kit design 09"
                   aria-label="View larger: Seniors kit design 09">
                   <img
-                    src="img/seniors/BackMEIS.jpg"
+                    src="img/seniors/BackMEIS.jpg" width="4000" height="4000"
                     alt="Seniors kit design 09"
                     loading="lazy"
                     decoding="async">
@@ -1097,11 +1106,11 @@
               <div class="fig sq contain">
                 <a
                   class="lb"
-                  href="img/seniors/senior-10-thumb.webp"
+                  href="assets/seniors/OlYVE X DESIGNS 2025-10.png"
                   data-caption="Seniors kit design 10"
                   aria-label="View larger: Seniors kit design 10">
                   <img
-                    src="img/seniors/senior-10-thumb.webp"
+                    src="assets/seniors/OlYVE X DESIGNS 2025-10.png" width="8000" height="4500"
                     alt="Seniors kit design 10"
                     loading="lazy"
                     decoding="async">
@@ -1116,7 +1125,7 @@
                   data-caption="Seniors kit design 11"
                   aria-label="View larger: Seniors kit design 11">
                   <img
-                    src="img/seniors/FrontRLS.jpg"
+                    src="img/seniors/FrontRLS.jpg" width="4000" height="4000"
                     alt="Seniors kit design 11"
                     loading="lazy"
                     decoding="async">
@@ -1130,7 +1139,7 @@
                   href="img/seniors/BackRLS.jpg"
                   data-caption="Seniors kit — polo"
                   aria-label="View larger: Seniors kit — polo">
-                  <img src="img/seniors/BackRLS.jpg" alt="Seniors kit — polo" loading="lazy" decoding="async">
+                  <img src="img/seniors/BackRLS.jpg" width="4000" height="4000" alt="Seniors kit — polo" loading="lazy" decoding="async">
                 </a>
               </div>
             </li>
@@ -1141,7 +1150,7 @@
                   href="img/seniors/Hoodie-RLS.png"
                   data-caption="Seniors kit — polo"
                   aria-label="View larger: Seniors kit — polo">
-                  <img src="img/seniors/Hoodie-RLS.png" alt="Seniors kit — polo" loading="lazy" decoding="async">
+                  <img src="img/seniors/Hoodie-RLS.png" width="3425" height="1926" alt="Seniors kit — polo" loading="lazy" decoding="async">
                 </a>
               </div>
             </li>
@@ -1152,7 +1161,7 @@
                   href="img/seniors/FrontESC.jpg"
                   data-caption="Seniors kit — polo"
                   aria-label="View larger: Seniors kit — polo">
-                  <img src="img/seniors/FrontESC.jpg" alt="Seniors kit — polo" loading="lazy" decoding="async">
+                  <img src="img/seniors/FrontESC.jpg" width="4000" height="4000" alt="Seniors kit — polo" loading="lazy" decoding="async">
                 </a>
               </div>
             </li>
@@ -1163,7 +1172,7 @@
                   href="img/seniors/BackESC.jpg"
                   data-caption="Seniors kit — polo"
                   aria-label="View larger: Seniors kit — polo">
-                  <img src="img/seniors/BackESC.jpg" alt="Seniors kit — polo" loading="lazy" decoding="async">
+                  <img src="img/seniors/BackESC.jpg" width="4000" height="4000" alt="Seniors kit — polo" loading="lazy" decoding="async">
                 </a>
               </div>
             </li>
@@ -1174,7 +1183,7 @@
                   href="img/seniors/HoodieESC.png"
                   data-caption="Seniors kit — polo"
                   aria-label="View larger: Seniors kit — polo">
-                  <img src="img/seniors/HoodieESC.png" alt="Seniors kit — polo" loading="lazy" decoding="async">
+                  <img src="img/seniors/HoodieESC.png" width="3425" height="1926" alt="Seniors kit — polo" loading="lazy" decoding="async">
                 </a>
               </div>
             </li>
@@ -1185,7 +1194,7 @@
                   href="img/seniors/hoodieAZ.png"
                   data-caption="Seniors kit — polo"
                   aria-label="View larger: Seniors kit — polo">
-                  <img src="img/seniors/hoodieAZ.png" alt="Seniors kit — polo" loading="lazy" decoding="async">
+                  <img src="img/seniors/hoodieAZ.png" width="3425" height="1926" alt="Seniors kit — polo" loading="lazy" decoding="async">
                 </a>
               </div>
             </li>
@@ -1196,7 +1205,7 @@
                   href="img/seniors/HoodieSIS.png"
                   data-caption="Seniors kit — polo"
                   aria-label="View larger: Seniors kit — polo">
-                  <img src="img/seniors/HoodieSIS.png" alt="Seniors kit — polo" loading="lazy" decoding="async">
+                  <img src="img/seniors/HoodieSIS.png" width="3425" height="1926" alt="Seniors kit — polo" loading="lazy" decoding="async">
                 </a>
               </div>
             </li>
@@ -1225,11 +1234,11 @@
               <div class="fig wd">
                 <a
                   class="lb"
-                  href="img/collab/snitch-thumb.webp"
+                  href="img/collab/snitch.webp"
                   data-caption="Snitch visualizer — Marwan Moussa"
                   aria-label="View larger: Snitch visualizer — Marwan Moussa">
                   <img
-                    src="img/collab/snitch-thumb.webp"
+                    src="img/collab/snitch.webp" width="1800" height="1013"
                     alt="Snitch visualizer — Marwan Moussa"
                     loading="lazy"
                     decoding="async">
@@ -1273,7 +1282,7 @@
                   href="img/3d/Render1.png"
                   data-caption="CGI For ElMalahy"
                   aria-label="View larger: CGI For ElMalahy">
-                  <img src="img/3d/Render1.png" alt="CGI For ElMalahy" loading="lazy" decoding="async">
+                  <img src="img/3d/Render1.png" width="1080" height="1920" alt="CGI For ElMalahy" loading="lazy" decoding="async">
                 </a>
               </div>
               <p class="cap">
@@ -1291,10 +1300,10 @@
               <div class="fig st">
                 <a
                   class="lb"
-                  href="img/3d/render-02-thumb.webp"
+                  href="assets/3D/Render2.png"
                   data-caption="CGI 02"
                   aria-label="View larger: CGI 02">
-                  <img src="img/3d/render-02-thumb.webp" alt="CGI 02" loading="lazy" decoding="async">
+                  <img src="assets/3D/Render2.png" width="1080" height="1920" alt="CGI 02" loading="lazy" decoding="async">
                 </a>
               </div>
               <p class="cap">
@@ -1312,10 +1321,10 @@
               <div class="fig st">
                 <a
                   class="lb"
-                  href="img/3d/render-03-thumb.webp"
+                  href="assets/3D/Render3.png"
                   data-caption="CGI 03"
                   aria-label="View larger: CGI 03">
-                  <img src="img/3d/render-03-thumb.webp" alt="CGI 03" loading="lazy" decoding="async">
+                  <img src="assets/3D/Render3.png" width="2160" height="3840" alt="CGI 03" loading="lazy" decoding="async">
                 </a>
               </div>
               <p class="cap">
@@ -1333,11 +1342,11 @@
               <div class="fig st">
                 <a
                   class="lb"
-                  href="img/3d/render-04-thumb.webp"
+                  href="assets/3D/Render4.png"
                   data-caption="Logo 3D for SOUTSHARQ"
                   aria-label="View larger: Logo 3D for SOUTSHARQ">
                   <img
-                    src="img/3d/render-04-thumb.webp"
+                    src="assets/3D/Render4.png" width="1080" height="1920"
                     alt="Logo 3D for SOUTSHARQ"
                     loading="lazy"
                     decoding="async">
@@ -1385,11 +1394,11 @@
               <div class="fig wd">
                 <a
                   class="lb"
-                  href="img/backscreen/visual-01-thumb.webp"
+                  href="assets/3D/visual.png"
                   data-caption="Visual backscreen 01"
                   aria-label="View larger: Visual backscreen 01">
                   <img
-                    src="img/backscreen/visual-01-thumb.webp"
+                    src="assets/3D/visual.png" width="1920" height="1080"
                     alt="Visual backscreen 01"
                     loading="lazy"
                     decoding="async">
@@ -1423,11 +1432,11 @@
               <div class="fig nat">
                 <a
                   class="lb"
-                  href="img/exhibitions/exhibition-01-thumb.webp"
+                  href="assets/exhibition/exhibition1.jpg"
                   data-caption="Exhibition 01"
                   aria-label="View larger: Exhibition 01">
                   <img
-                    src="img/exhibitions/exhibition-01-thumb.webp"
+                    src="assets/exhibition/exhibition1.jpg" width="750" height="858"
                     alt="Exhibition 01"
                     loading="lazy"
                     decoding="async">
@@ -1442,11 +1451,11 @@
               <div class="fig nat">
                 <a
                   class="lb"
-                  href="img/exhibitions/exhibition-02-thumb.webp"
+                  href="assets/exhibition/exhibition2.jpg"
                   data-caption="Exhibition 02"
                   aria-label="View larger: Exhibition 02">
                   <img
-                    src="img/exhibitions/exhibition-02-thumb.webp"
+                    src="assets/exhibition/exhibition2.jpg" width="4032" height="3024"
                     alt="Exhibition 02"
                     loading="lazy"
                     decoding="async">
@@ -1473,13 +1482,9 @@
         data-title="Photography &amp; Editing"
         aria-labelledby="h-photography">
         <div class="wrap">
-          <nav class="crumbs" aria-label="Breadcrumb">
-            <a href="#/work">All projects</a>
-            <span>/</span>
-            <span>Personal</span>
-          </nav>
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span>/</span><span>Photographer</span></nav>
           <header class="view-head">
-            <h1 id="h-photography" tabindex="-1">Photography &amp; Editing</h1>
+            <h1 id="h-photography" tabindex="-1" data-type>Photographer</h1>
             <p class="lede">
               Some of my photography content shot on a Digi Cam, iPhone, and rented professional cameras —
               covering concerts, portraits, and street moments, with post-processing and color grading handled in
@@ -1494,7 +1499,7 @@
                   href="img/photography/01.jpeg"
                   data-caption="Photograph 1"
                   aria-label="View larger: Photograph 1">
-                  <img src="img/photography/01.jpeg" alt="Photograph 1" loading="lazy" decoding="async">
+                  <img src="img/photography/01.jpeg" width="888" height="1600" alt="Photograph 1" loading="lazy" decoding="async">
                 </a>
               </div>
             </li>
@@ -1505,7 +1510,7 @@
                   href="img/photography/02.jpeg"
                   data-caption="Photograph 2"
                   aria-label="View larger: Photograph 2">
-                  <img src="img/photography/02.jpeg" alt="Photograph 2" loading="lazy" decoding="async">
+                  <img src="img/photography/02.jpeg" width="720" height="1280" alt="Photograph 2" loading="lazy" decoding="async">
                 </a>
               </div>
             </li>
@@ -1516,7 +1521,7 @@
                   href="img/photography/03.jpeg"
                   data-caption="Photograph 3"
                   aria-label="View larger: Photograph 3">
-                  <img src="img/photography/03.jpeg" alt="Photograph 3" loading="lazy" decoding="async">
+                  <img src="img/photography/03.jpeg" width="900" height="1600" alt="Photograph 3" loading="lazy" decoding="async">
                 </a>
               </div>
             </li>
@@ -1527,7 +1532,7 @@
                   href="img/photography/04.jpeg"
                   data-caption="Photograph 4"
                   aria-label="View larger: Photograph 4">
-                  <img src="img/photography/04.jpeg" alt="Photograph 4" loading="lazy" decoding="async">
+                  <img src="img/photography/04.jpeg" width="960" height="1280" alt="Photograph 4" loading="lazy" decoding="async">
                 </a>
               </div>
             </li>
@@ -1538,7 +1543,7 @@
                   href="img/photography/05.jpeg"
                   data-caption="Photograph 5"
                   aria-label="View larger: Photograph 5">
-                  <img src="img/photography/05.jpeg" alt="Photograph 5" loading="lazy" decoding="async">
+                  <img src="img/photography/05.jpeg" width="960" height="1280" alt="Photograph 5" loading="lazy" decoding="async">
                 </a>
               </div>
             </li>
@@ -1549,7 +1554,7 @@
                   href="img/photography/06.jpeg"
                   data-caption="Photograph 6"
                   aria-label="View larger: Photograph 6">
-                  <img src="img/photography/06.jpeg" alt="Photograph 6" loading="lazy" decoding="async">
+                  <img src="img/photography/06.jpeg" width="854" height="1280" alt="Photograph 6" loading="lazy" decoding="async">
                 </a>
               </div>
             </li>
@@ -1580,11 +1585,11 @@
               <div class="fig nat">
                 <a
                   class="lb"
-                  href="img/my-artworks/art-07-thumb.webp"
+                  href="img/my-artworks/art-07.webp"
                   data-caption="Artwork 7"
                   aria-label="View larger: Artwork 7">
                   <img
-                    src="img/my-artworks/art-07-thumb.webp"
+                    src="img/my-artworks/art-07.webp" width="1439" height="1800"
                     alt="Artwork 7"
                     loading="lazy"
                     decoding="async">
@@ -1595,11 +1600,11 @@
               <div class="fig nat">
                 <a
                   class="lb"
-                  href="img/my-artworks/art-06-thumb.webp"
+                  href="img/my-artworks/art-06.webp"
                   data-caption="Artwork 6"
                   aria-label="View larger: Artwork 6">
                   <img
-                    src="img/my-artworks/art-06-thumb.webp"
+                    src="img/my-artworks/art-06.webp" width="750" height="914"
                     alt="Artwork 6"
                     loading="lazy"
                     decoding="async">
@@ -1610,11 +1615,11 @@
               <div class="fig nat">
                 <a
                   class="lb"
-                  href="img/my-artworks/art-05-thumb.webp"
+                  href="img/my-artworks/art-05.webp"
                   data-caption="Artwork 5"
                   aria-label="View larger: Artwork 5">
                   <img
-                    src="img/my-artworks/art-05-thumb.webp"
+                    src="img/my-artworks/art-05.webp" width="960" height="1280"
                     alt="Artwork 5"
                     loading="lazy"
                     decoding="async">
@@ -1625,11 +1630,11 @@
               <div class="fig nat">
                 <a
                   class="lb"
-                  href="img/my-artworks/art-01-thumb.webp"
+                  href="img/my-artworks/art-01.webp"
                   data-caption="Artwork 1"
                   aria-label="View larger: Artwork 1">
                   <img
-                    src="img/my-artworks/art-01-thumb.webp"
+                    src="img/my-artworks/art-01.webp" width="1134" height="1440"
                     alt="Artwork 1"
                     loading="lazy"
                     decoding="async">
@@ -1640,11 +1645,11 @@
               <div class="fig nat">
                 <a
                   class="lb"
-                  href="img/my-artworks/art-02-thumb.webp"
+                  href="img/my-artworks/art-02.webp"
                   data-caption="Artwork 2"
                   aria-label="View larger: Artwork 2">
                   <img
-                    src="img/my-artworks/art-02-thumb.webp"
+                    src="img/my-artworks/art-02.webp" width="1024" height="1024"
                     alt="Artwork 2"
                     loading="lazy"
                     decoding="async">
@@ -1655,11 +1660,11 @@
               <div class="fig nat">
                 <a
                   class="lb"
-                  href="img/my-artworks/art-03-thumb.webp"
+                  href="img/my-artworks/art-03.webp"
                   data-caption="Artwork 3"
                   aria-label="View larger: Artwork 3">
                   <img
-                    src="img/my-artworks/art-03-thumb.webp"
+                    src="img/my-artworks/art-03.webp" width="1500" height="1500"
                     alt="Artwork 3"
                     loading="lazy"
                     decoding="async">
@@ -1670,11 +1675,11 @@
               <div class="fig nat">
                 <a
                   class="lb"
-                  href="img/my-artworks/art-04-thumb.webp"
+                  href="img/my-artworks/art-04.webp"
                   data-caption="Artwork 4"
                   aria-label="View larger: Artwork 4">
                   <img
-                    src="img/my-artworks/art-04-thumb.webp"
+                    src="img/my-artworks/art-04.webp" width="1080" height="810"
                     alt="Artwork 4"
                     loading="lazy"
                     decoding="async">
@@ -1685,11 +1690,11 @@
               <div class="fig nat">
                 <a
                   class="lb"
-                  href="img/my-artworks/art-08-thumb.webp"
+                  href="img/my-artworks/art-08.webp"
                   data-caption="Artwork 8"
                   aria-label="View larger: Artwork 8">
                   <img
-                    src="img/my-artworks/art-08-thumb.webp"
+                    src="img/my-artworks/art-08.webp" width="1800" height="1800"
                     alt="Artwork 8"
                     loading="lazy"
                     decoding="async">
@@ -1700,11 +1705,11 @@
               <div class="fig nat">
                 <a
                   class="lb"
-                  href="img/my-artworks/art-09-thumb.webp"
+                  href="img/my-artworks/art-09.webp"
                   data-caption="Artwork 9"
                   aria-label="View larger: Artwork 9">
                   <img
-                    src="img/my-artworks/art-09-thumb.webp"
+                    src="img/my-artworks/art-09.webp" width="1500" height="1500"
                     alt="Artwork 9"
                     loading="lazy"
                     decoding="async">
@@ -1719,7 +1724,7 @@
                   data-caption="Artwork 9"
                   aria-label="View larger: Artwork 9">
                   <img
-                    src="img/artworks/artwork09.png"
+                    src="img/artworks/artwork09.png" width="1080" height="1350"
                     alt="Artwork 9"
                     loading="lazy"
                     decoding="async">
@@ -1730,11 +1735,11 @@
               <div class="fig nat">
                 <a
                   class="lb"
-                  href="img/artworks/artwork10.webp"
+                  href="img/artworks/artwork10.png"
                   data-caption="Artwork 10"
                   aria-label="View larger: Artwork 10">
                   <img
-                    src="img/artworks/artwork10.webp"
+                    src="img/artworks/artwork10.png" width="3598" height="4887"
                     alt="Artwork 10"
                     loading="lazy"
                     decoding="async">
@@ -1746,6 +1751,33 @@
             <a href="#/photography"><small>← Previous</small><strong>Photography &amp; Editing</strong></a>
             <a class="next" href="#/brands"><small>Next →</small><strong>Work Experience</strong></a>
           </nav>
+        </div>
+      </section>
+      <section class="view" id="view-dev" data-title="Software Engineer" aria-labelledby="h-dev">
+        <a class="t-back" href="#/">← BACK HOME</a>
+        <div class="term">
+          <div class="term-bar"><span class="t-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>youssef@dev: ~</span></div>
+          <div class="term-body">
+            <div class="t-banner"><span>YOUSSEF&nbsp;::</span><h1 id="h-dev" tabindex="-1" data-type>SOFTWARE ENGINEER</h1></div>
+            <p class="t-line"><b>$</b><span>About</span></p>
+            <div class="t-block"><p>Software Engineering student at the Egyptian Chinese University.</p><p>Web and mobile development, with a designer's eye for how it looks.</p></div>
+            <p class="t-line"><b>$</b><span>tree ~/projects</span><i># what I have worked on</i></p>
+            <p class="t-dir t-root">projects/</p>
+            <ul class="t-tree" id="term-tree"></ul>
+            <p class="t-soft" id="term-count"></p>
+            <p class="t-line"><b>$</b><span>ls -la ~/projects</span><i># things I built. click a folder</i></p>
+            <div id="term-projects"></div>
+            <p class="t-line"><b>$</b><span>cat contact.txt</span></p>
+            <div class="t-block">
+              <p>mail: <a class="t-link" href="mailto:youssefatteya25@gmail.com">youssefatteya25@gmail.com</a></p>
+              <p>phone: <a class="t-link" href="tel:+201000703564">+201000703564</a></p>
+              <p>github: <a class="t-link" href="https://github.com/yusfmohamed" target="_blank" rel="noopener">github.com/yusfmohamed</a></p>
+            </div>
+            <p class="t-line"><b>$</b><span>./start-a-project</span></p>
+            <div class="t-block"><a class="t-run" href="mailto:youssefatteya25@gmail.com?subject=New%20project">run ▶ tell me what you need</a></div>
+            <div id="term-log" role="log"></div>
+            <form class="t-line" id="term-form"><label for="term-in"><b>$</b><span class="sr">Type a command, for example help</span></label><input id="term-in" type="text" placeholder=" " autocomplete="off" autocapitalize="off" spellcheck="false"></form>
+          </div>
         </div>
       </section>
       <section class="view" id="view-contact" data-title="Contact" aria-labelledby="h-contact">
@@ -1822,7 +1854,7 @@
       </section>
     </main>
     <footer class="wrap foot">
-      <p>© <span id="year">2026</span> Youssef Mohamed — Graphic Designer &amp; Software Engineer</p>
+      <p>© <span id="year">2026</span> Youssef Mohamed — Graphic Designer, Photographer &amp; Software Engineer</p>
     </footer>
     <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
       <button class="lb-btn lb-close" type="button" aria-label="Close">✕</button>
@@ -1834,5 +1866,7 @@
       </figure>
     </div>
     <script src="app.js" defer></script>
+    <script src="projects.js" defer></script>
+    <script src="terminal.js" defer></script>
   </body>
 </html>
