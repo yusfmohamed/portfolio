@@ -33,7 +33,7 @@ window.PROJECTS = [
     code: ''
   },
   {
-    folder: 'rpa-automation',
+    folder: 'ai-automation',
     title: 'Signature Detection',
     name: 'signature-detection',
     year: '',
