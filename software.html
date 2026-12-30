@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Software Engineer — Youssef Mohamed</title>
+    <link rel="icon" href="favicon.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="software.css">
+    <script>
+      document.documentElement.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <main>
+      <a class="t-back" href="index.html">← BACK HOME</a>
+
+      <div class="term">
+        <div class="term-bar">
+          <span class="t-dots" aria-hidden="true">
+            <i></i>
+            <i></i>
+            <i></i>
+          </span>
+          <span>youssef@dev: ~</span>
+        </div>
+
+        <div class="term-body">
+          <div class="t-banner">
+            <span>YOUSSEF&nbsp;:</span>
+            <h1 id="h-dev" tabindex="-1">SOFTWARE ENGINEER</h1>
+          </div>
+
+          <p class="t-line"><b>$</b><span>About</span></p>
+          <div class="t-block">
+            <p>Software Engineer passionate about Data Analysis and Machine Learning, Web and mobile development, with a designer's eye for how it looks.</p>
+          </div>
+
+          <p class="t-line"><b>$</b><span>tree ~/projects</span><i># what I have worked on</i></p>
+          <p class="t-dir t-root">projects/</p>
+          <ul class="t-tree" id="term-tree"></ul>
+          <p class="t-soft" id="term-count"></p>
+
+          <p class="t-line"><b>$</b><span>ls -la ~/projects</span><i># things I built. click a folder</i></p>
+          <div id="term-projects"></div>
+
+          <p class="t-line"><b>$</b><span>cat contact.txt</span></p>
+          <div class="t-block">
+            <p>mail: <a class="t-link" href="mailto:youssefatteya25@gmail.com">youssefatteya25@gmail.com</a></p>
+            <p>phone: <a class="t-link" href="tel:+201000703564">+201000703564</a></p>
+            <p>github: <a class="t-link" href="https://github.com/yusfmohamed" target="_blank" rel="noopener">github.com/yusfmohamed</a></p>
+          </div>
+
+          <p class="t-line"><b>$</b><span>./start-a-project</span></p>
+          <div class="t-block">
+            <a class="t-run" href="mailto:youssefatteya25@gmail.com?subject=New%20project">run ▶ tell me what you need</a>
+          </div>
+
+          <div id="term-log" role="log"></div>
+          <form class="t-line" id="term-form">
+            <label for="term-in">
+              <b>$</b>
+              <span class="sr">Type a command, for example help</span>
+            </label>
+            <input id="term-in" type="text" placeholder=" " autocomplete="off" autocapitalize="off" spellcheck="false">
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <script src="software.js"></script>
+  </body>
+</html>

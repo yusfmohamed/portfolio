@@ -1,0 +1,279 @@
+/* Home page only */
+
+/* Theme and shared design tokens */
+:root {
+  --bg: #fcfcfa;
+  --ink: #0b0b0b;
+  --muted: #8b8b86;
+  --line: #dcdcd6;
+  --red: #e5392b;
+  --faint: rgba(0, 0, 0, .055);
+  --sans: 'Inter Tight', 'Helvetica Neue', Arial, sans-serif;
+  --mono: 'Space Mono', ui-monospace, Menlo, monospace;
+  --pad: clamp(16px, 2.1vw, 40px);
+}
+
+:root[data-theme="dark"] {
+  --bg: #0c0c0c;
+  --ink: #f2f2ee;
+  --muted: #85857f;
+  --line: #2a2a28;
+  --faint: rgba(255, 255, 255, .06);
+}
+
+/* Base styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  overflow-x: hidden;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+}
+
+/* Header */
+.hdr {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px var(--pad);
+  background: var(--bg);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+}
+
+.brand i {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--red);
+}
+
+/* Main navigation */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2vw, 34px);
+  font-size: .95rem;
+  font-weight: 600;
+}
+
+.nav a:hover {
+  color: var(--red);
+}
+
+.nav .other {
+  color: var(--muted);
+}
+
+.menu {
+  display: none;
+  font-weight: 700;
+}
+
+/* Main content */
+main {
+  padding: 0 var(--pad) 50px;
+}
+
+h1 {
+  padding: clamp(20px, 4vw, 60px) 0 clamp(36px, 5vw, 70px);
+  font-size: clamp(3.4rem, 13vw, 15rem);
+  font-weight: 800;
+  letter-spacing: -.06em;
+  line-height: .88;
+}
+
+.doors {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(16px, 2.1vw, 40px);
+  margin-bottom: 90px;
+}
+
+.doors a:nth-child(1) .ph img {
+  --photo-x: 60%;
+  --photo-y: 5%;
+}
+
+.doors a {
+  display: block;
+}
+
+/* Portfolio cards */
+.tags {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+  font: .7rem var(--mono);
+  text-transform: uppercase;
+}
+
+.tags b {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.tags i {
+  border: 1px solid var(--ink);
+  border-radius: 30px;
+  padding: 6px 12px;
+  font-style: normal;
+}
+
+.ph {
+  display: block;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--faint);
+}
+
+.ph img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--photo-x, 50%) var(--photo-y, 50%);
+  transition: transform .6s;
+}
+
+.doors a:hover img {
+  transform: scale(1.05);
+}
+
+.code {
+  display: flex;
+  align-items: flex-end;
+  padding: 8%;
+  background: #101010;
+  color: #eee;
+  font: clamp(.85rem, 1.5vw, 1.4rem)/1.9 var(--mono);
+}
+
+.code em {
+  display: inline-block;
+  width: .6em;
+  height: 1.1em;
+  margin-left: 6px;
+  vertical-align: -.2em;
+  background: var(--red);
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.doors strong {
+  display: block;
+  margin-top: 16px;
+  font-size: clamp(1.7rem, 3vw, 3.4rem);
+  letter-spacing: -.045em;
+}
+
+.doors a:hover strong {
+  color: var(--red);
+}
+
+/* Footer links */
+.links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0 20px;
+  border-top: 1px solid var(--ink);
+}
+
+.links a {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding: 20px 0;
+  font-weight: 700;
+}
+
+.links a:hover {
+  color: var(--red);
+}
+
+/* Responsive layout */
+@media (max-width: 900px) {
+  .menu {
+    display: block;
+  }
+
+  .nav {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 16px var(--pad) 28px;
+    border-bottom: 1px solid var(--line);
+    background: var(--bg);
+    font-size: 1.5rem;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+}
+
+@media (max-width: 760px) {
+  .doors {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .ph {
+    aspect-ratio: 4 / 3;
+  }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photographer — Youssef Mohamed</title>
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&amp;family=Space+Mono&amp;display=swap">
+<link rel="stylesheet" href="photography.css">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+<header class="hdr"><a class="brand" href="index.html"><i></i>Youssef Mohamed</a><button type="button" class="menu">Menu</button><nav class="nav"><a href="#index">Index</a><a href="#archive">Archive</a><a href="#services">Services</a><a href="#contact">Contact</a><a class="other" href="design.html">Design ↗</a><a class="other" href="software.html">Software ↗</a><button type="button" id="theme">◐ Theme</button></nav></header>
+<main>
+<h1 class="title" id="page-title">Photographer</h1>
+<div class="wave" aria-hidden="true"></div>
+<div class="feature-bar"><div><h2 id="f-name" style="font-size:1.4rem"></h2><p class="mono" id="f-about"></p></div><button type="button" class="next"><span><span class="mono" id="f-count"></span><strong id="f-next"></strong></span><b>→</b></button></div>
+<div class="strip"></div>
+<section class="sec" id="about"><div class="rule mono"><span>+ 01 &nbsp; About</span><span><span class="coords">30.04° N — 31.23° E</span><br><span id="clock">Cairo</span></span></div><p class="statement"></p></section>
+<section class="sec" id="index"><div class="rule mono"><span>+ 02 &nbsp; Index</span></div><div class="grid"></div></section>
+<section class="sec" id="archive"><div class="rule mono"><span>+ 03 &nbsp; Archive</span></div><div class="wall"></div></section>
+<section class="sec services" id="services"><div class="ghost" aria-hidden="true">Youssef Mohamed<br>Photographer.<br>Made in Cairo.<br>Youssef Mohamed<br>Photographer.</div><div class="rule mono"><span>+ 04 &nbsp; Services</span></div><div id="service-list"></div></section>
+<div hidden><div id="client-list"></div><div id="job-list"></div></div>
+<section class="sec contact" id="contact"><h2>Let's work<br>together.</h2><div class="links"><a href="tel:+201000703564">+20 1000703564 ↗</a><a href="mailto:youssefatteya25@gmail.com">youssefatteya25@gmail.com ↗</a><a href="https://instagram.com/yusf4u" target="_blank" rel="noopener">Instagram ↗</a><a href="https://behance.net/yusf4u" target="_blank" rel="noopener">Behance ↗</a><a href="https://linkedin.com/in/yusfmohamed" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/yusfmohamed" target="_blank" rel="noopener">GitHub ↗</a></div></section>
+</main>
+<div class="project" hidden>
+<div class="hdr"><a class="brand" href="index.html"><i></i>Youssef Mohamed</a><a class="close" href="#index">Close ✕</a></div>
+<h2 class="title" id="p-title"></h2>
+<div class="wave" aria-hidden="true"></div>
+<div class="feature-bar"><p class="mono" id="p-about"></p><a class="next" id="p-link" href="#"><span><span class="mono" id="p-count"></span><strong id="p-next"></strong></span><b>→</b></a></div>
+<div class="shots"></div>
+</div>
+<div class="viewer" hidden role="dialog" aria-modal="true" aria-label="Image"><img src="data:," alt=""><button type="button" class="x" aria-label="Close">✕</button><button type="button" class="prev" aria-label="Previous">←</button><button type="button" class="nxt" aria-label="Next">→</button></div>
+<script src="photography.js"></script>
+</body>
+</html>
