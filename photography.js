@@ -166,7 +166,7 @@ var CARDS = [
     "sub": "Shot and graded",
     "year": "",
     "image": {
-      "src": "assets/photography/09.jpg",
+      "src": "assets/Photography/09.jpg",
       "w": 854,
       "h": 1280,
       "alt": "Photograph 6"
@@ -181,7 +181,7 @@ var CARDS = [
     "sub": "image graded",
     "year": "",
     "image": {
-      "src": "assets/photography/edit4.jpg",
+      "src": "assets/Photography/edit4.jpg",
       "w": 854,
       "h": 1280,
       "alt": "Photograph 6"
@@ -196,7 +196,7 @@ var CARDS = [
     "sub": "image graded and editing",
     "year": "",
     "image": {
-      "src": "assets/photography/edit5.jpeg",
+      "src": "assets/Photography/edit5.jpeg",
       "w": 854,
       "h": 1280,
       "alt": "Photograph 6"
@@ -211,7 +211,7 @@ var CARDS = [
     "sub": "frames from behind the scenes",
     "year": "",
     "image": {
-      "src": "assets/photography/bts2.jpeg",
+      "src": "assets/Photography/bts2.jpeg",
       "w": 854,
       "h": 1280,
       "alt": "Photograph 6"
@@ -286,13 +286,13 @@ var PROJECTS = [
         "alt": "Photograph 1"
       },
       {
-        "src": "assets/photography/10.jpg",
+        "src": "assets/Photography/10.JPG",
         "w": 600,
         "h": 1000,
         "alt": "Photograph 2"
       },
       {
-        "src": "assets/photography/09.jpg",
+        "src": "assets/Photography/09.jpg",
         "w": 900,
         "h": 1600,
         "alt": "Photograph 3"
@@ -306,19 +306,19 @@ var PROJECTS = [
     "about": "capturing the essence of behind-the-scenes moments,documenting the creative process and the people involved",
     "images": [
       {
-        "src": "assets/photography/bts2.jpeg",
+        "src": "assets/Photography/bts2.jpeg",
         "w": 888,
         "h": 1600,
         "alt": "Photograph 1"
       },
       {
-        "src": "assets/photography/bts3.jpeg",
+        "src": "assets/Photography/bts3.jpeg",
         "w": 600,
         "h": 1000,
         "alt": "Photograph 2"
       },
       {
-        "src": "assets/photography/bts5.jpeg",
+        "src": "assets/Photography/bts5.jpeg",
         "w": 900,
         "h": 1600,
         "alt": "Photograph 3"
@@ -332,19 +332,19 @@ var PROJECTS = [
     "about": "Fine-tuning colors and tones to create a cohesive visual style, edited in Adobe Photoshop.",
     "images": [
       {
-        "src": "assets/photography/edit4.jpg",
+        "src": "assets/Photography/edit4.jpg",
         "w": 888,
         "h": 1600,
         "alt": "Photograph 1"
       },
       {
-        "src": "assets/photography/edit5.jpeg",
+        "src": "assets/Photography/edit5.jpeg",
         "w": 600,
         "h": 1000,
         "alt": "Photograph 2"
       },
       {
-        "src": "assets/photography/edit6.jpeg  ",
+        "src": "assets/Photography/edit6.jpeg",
         "w": 900,
         "h": 1600,
         "alt": "Photograph 3"
