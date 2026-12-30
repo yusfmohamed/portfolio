@@ -2,7 +2,7 @@
    PROJECTS: each project page   CARDS: the numbered grid (image: null = big text card)
    STATEMENT: the big sentence ({0},{1}… show INLINE pictures)   w/h = picture size in pixels */
 
-var STATEMENT = "Cairo-based {0} photographer shooting concerts, {1} portraits and {2} street moments, {3} then grading every frame {4} in Photoshop. {5}";
+var STATEMENT = "Cairo-based photographer shooting concerts, portraits and street moments, then grading every frame in Photoshop and";
 
 var INLINE = [
   {
@@ -40,7 +40,7 @@ var INLINE = [
     "w": 854,
     "h": 1280,
     "alt": "Photograph 6"
-  }
+  },
 ];
 
 var SERVICES = [
@@ -143,9 +143,9 @@ var CARDS = [
     }
   },
   {
-    "project": "landscapes",
+    "project": "Portraits",
     "tags": [
-      "Landscape"
+      "Portrait"
     ],
     "title": "Frame 06",
     "sub": "Shot and graded",
@@ -156,7 +156,68 @@ var CARDS = [
       "h": 1280,
       "alt": "Photograph 6"
     }
+  },
+    {
+    "project": "Portraits",
+    "tags": [
+      "Portrait"
+    ],
+    "title": "Frame 07",
+    "sub": "Shot and graded",
+    "year": "",
+    "image": {
+      "src": "assets/photography/09.jpg",
+      "w": 854,
+      "h": 1280,
+      "alt": "Photograph 6"
+    }
+  },
+      {
+    "project": "Color Grading",
+    "tags": [
+      "coloring"
+    ],
+    "title": "",
+    "sub": "image graded",
+    "year": "",
+    "image": {
+      "src": "assets/photography/edit4.jpg",
+      "w": 854,
+      "h": 1280,
+      "alt": "Photograph 6"
+    }
+  },
+        {
+    "project": "Color Grading",
+    "tags": [
+      "coloring"
+    ],
+    "title": "",
+    "sub": "image graded and editing",
+    "year": "",
+    "image": {
+      "src": "assets/photography/edit5.jpeg",
+      "w": 854,
+      "h": 1280,
+      "alt": "Photograph 6"
+    }
+  },
+          {
+    "project": "BTS Sessions",
+    "tags": [
+      "BTS", "DIGI CAM"
+    ],
+    "title": "",
+    "sub": "frames from behind the scenes",
+    "year": "",
+    "image": {
+      "src": "assets/photography/bts2.jpeg",
+      "w": 854,
+      "h": 1280,
+      "alt": "Photograph 6"
+    }
   }
+ 
 ];
 
 var PROJECTS = [
@@ -205,13 +266,91 @@ var PROJECTS = [
         "alt": "Photograph 5"
       },
       {
-        "src": "img/photography/06.jpeg",
+        "src": "img/photography/08.png",
         "w": 854,
         "h": 1280,
         "alt": "Photograph 6"
       }
     ]
-  }
+  },
+    {
+    "id": "Portraits",
+    "title": "Portraits",
+    "short": "Close-up shots and human interest.",
+    "about": "Intimate portraits capturing emotions and stories, edited and colour graded in Photoshop.",
+    "images": [
+      {
+        "src": "img/photography/06.jpeg",
+        "w": 888,
+        "h": 1600,
+        "alt": "Photograph 1"
+      },
+      {
+        "src": "assets/photography/10.jpg",
+        "w": 600,
+        "h": 1000,
+        "alt": "Photograph 2"
+      },
+      {
+        "src": "assets/photography/09.jpg",
+        "w": 900,
+        "h": 1600,
+        "alt": "Photograph 3"
+      }
+    ]
+  },
+   {
+    "id": "BTS Sessions",
+    "title": "BTS Sessions",
+    "short": "Behind-the-scenes moments.",
+    "about": "capturing the essence of behind-the-scenes moments,documenting the creative process and the people involved",
+    "images": [
+      {
+        "src": "assets/photography/bts2.jpeg",
+        "w": 888,
+        "h": 1600,
+        "alt": "Photograph 1"
+      },
+      {
+        "src": "assets/photography/bts3.jpeg",
+        "w": 600,
+        "h": 1000,
+        "alt": "Photograph 2"
+      },
+      {
+        "src": "assets/photography/bts5.jpeg",
+        "w": 900,
+        "h": 1600,
+        "alt": "Photograph 3"
+      }
+    ]
+  },
+     {
+    "id": "Color Grading",
+    "title": "Color Grading",
+    "short": "Enhancing images with color correction.",
+    "about": "Fine-tuning colors and tones to create a cohesive visual style, edited in Adobe Photoshop.",
+    "images": [
+      {
+        "src": "assets/photography/edit4.jpg",
+        "w": 888,
+        "h": 1600,
+        "alt": "Photograph 1"
+      },
+      {
+        "src": "assets/photography/edit5.jpeg",
+        "w": 600,
+        "h": 1000,
+        "alt": "Photograph 2"
+      },
+      {
+        "src": "assets/photography/edit6.jpeg  ",
+        "w": 900,
+        "h": 1600,
+        "alt": "Photograph 3"
+      }
+    ]
+  },
 ];
 
 var WALL = [
@@ -277,8 +416,16 @@ var WALL = [
     document.documentElement.setAttribute('data-theme', next);
     try { localStorage.setItem('theme', next); } catch (e) {}
   };
-  $('.menu').onclick = function () { $('.nav').classList.toggle('open'); };
-  $('.nav').addEventListener('click', function (e) { if (e.target.closest('a')) $('.nav').classList.remove('open'); });
+  $('.menu').onclick = function () {
+    var open = $('.nav').classList.toggle('open');
+    $('.menu').setAttribute('aria-expanded', open ? 'true' : 'false');
+  };
+  $('.nav').addEventListener('click', function (e) {
+    if (e.target.closest('a')) {
+      $('.nav').classList.remove('open');
+      $('.menu').setAttribute('aria-expanded', 'false');
+    }
+  });
 
   /* typed title */
   var h = $('#page-title'), text = h.textContent, n = 0;
