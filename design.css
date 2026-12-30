@@ -10,6 +10,8 @@ a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
 img { display: block; max-width: 100%; }
 :focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+.skip-link { position: fixed; left: var(--pad); top: -100px; z-index: 100; padding: 10px 14px; background: var(--ink); color: var(--bg); }
+.skip-link:focus { top: 10px; }
 
 /* header */
 .hdr { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; padding: 22px var(--pad); background: var(--bg); }
@@ -54,7 +56,8 @@ img { display: block; max-width: 100%; }
 .sec { padding-top: clamp(80px, 11vw, 180px); position: relative; }
 .rule { display: flex; align-items: center; gap: 18px; padding: 0 var(--pad) clamp(28px, 4vw, 56px); }
 .rule::after { content: ""; flex: 1; height: 1px; background: var(--line); order: 1; }
-.rule span:last-child { order: 2; text-align: right; }
+.rule h2 { flex: 0 0 auto; font: inherit; }
+.rule > :last-child { order: 2; text-align: right; }
 
 /* big statement with little pictures inside */
 .statement { padding: 0 var(--pad); font-size: clamp(2rem, 5.4vw, 6.4rem); font-weight: 700; letter-spacing: -.045em; line-height: 1.12; }

@@ -2,7 +2,7 @@
    PROJECTS: each project page   CARDS: the numbered grid (image: null = big text card)
    STATEMENT: the big sentence ({0},{1}… show INLINE pictures)   w/h = picture size in pixels */
 
-var STATEMENT = "Cairo-based {0} graphic designer working across music, {1} merch, {2} posters and 3D. {3} I turn sound and culture {4} into pictures {5} people remember.";
+var STATEMENT = "Cairo-based graphic designer working across music,  merch,  posters and 3D. I turn sound and culture  into pictures people remember.";
 
 var INLINE = [
   {
@@ -68,48 +68,48 @@ var SERVICES = [
   [
     "Live stage visuals",
     "Backscreen visuals for concerts and events, run through Resolume Arena."
+  ],
+  [
+    "UI / UX design",
+    "User interface and experience design for Websites, Apps and digital platforms."
+  ],
+  [
+    "Frontend Engineer",
+    "Development of responsive and accessible websites and web applications."
   ]
 ];
 
 var CLIENTS = [
   {
     "name": "Cairokee",
-    "logo": ""
+    // "logo": "assets/logos/Cairokee.png"
   },
   {
     "name": "Marwan Moussa",
     "logo": ""
   },
   {
-    "name": "Husayen",
+    "name": "Tamer Ashour",
     "logo": ""
   },
   {
-    "name": "Young Amr",
+    // "name": "ELMalahy",
+    "logo": "assets/logos/logo.png"
+  },
+  {
+    "name": "Yonyo",
     "logo": ""
   },
   {
-    "name": "ElMalahy",
+    "name": "Dallo",
     "logo": ""
   },
   {
-    "name": "Sout Sharq",
-    "logo": "img/brands/sout-sharq.webp"
+    "name": "Hala Sherif",
+    "logo": ""
   },
   {
-    "name": "OLYVE",
-    "logo": "img/brands/olyve.webp"
-  },
-  {
-    "name": "IM Rubiks",
-    "logo": "img/brands/im-rubiks.webp"
-  },
-  {
-    "name": "Mtown Studios",
-    "logo": "img/brands/mtown-studios-thumb.webp"
-  },
-  {
-    "name": "Buscar Brand",
+    // "name": "Buscar Brand",
     "logo": "img/brands/buscar.webp.webp"
   }
 ];
@@ -154,8 +154,8 @@ var CARDS = [
       "Posters",
       "Music"
     ],
-    "title": "Cairokee",
-    "sub": "Official poster",
+    "title": "Official posterS",
+    // "sub": "Official poster",
     "year": "",
     "image": {
       "src": "assets/cairoke_poster.jpg",
@@ -167,12 +167,17 @@ var CARDS = [
   {
     "project": "seniors",
     "tags": [
-      "Merch design"
+      "Merch design", "Apparel"
     ],
     "title": "Seniors Kits",
-    "sub": "Apparel and identity",
+    "sub": "GRADUATION COLLECTION",
     "year": "",
-    "image": null
+    "image": {
+      "src": "img/seniors/Front-SIS.png",
+      "w": 2342,
+      "h": 2692,
+      "alt": "Seniors kit — T-shirt front"
+    }
   },
   {
     "project": "3d",
@@ -180,8 +185,8 @@ var CARDS = [
       "3D",
       "CGI"
     ],
-    "title": "ElMalahy",
-    "sub": "CGI in Blender",
+    "title": "CGI PROJECTS",
+    // "sub": "CGI in Blender",
     "year": "",
     "image": {
       "src": "img/3d/Render1.png",
@@ -210,26 +215,16 @@ var CARDS = [
   {
     "project": "social",
     "tags": [
-      "Social media"
+      "Social media" , "Design"
     ],
     "title": "Social Posts",
-    "sub": "Artists and brands",
-    "year": "",
-    "image": null
-  },
-  {
-    "project": "seniors",
-    "tags": [
-      "Apparel"
-    ],
-    "title": "Seniors Kits",
-    "sub": "Graduation collection",
+    "sub": "post design",
     "year": "",
     "image": {
-      "src": "img/seniors/Front-SIS.png",
-      "w": 2342,
-      "h": 2692,
-      "alt": "Seniors kit — T-shirt front"
+      "src": "assets/social/01.png",
+      "w": 1439,
+      "h": 1800,
+      "alt": "Artwork 7"
     }
   },
   {
@@ -248,30 +243,13 @@ var CARDS = [
     }
   },
   {
-    "project": "3d",
-    "tags": [
-      "3D",
-      "Logo"
-    ],
-    "title": "SoutSharq",
-    "sub": "3D logo",
-    "year": "",
-    "image": {
-      "src": "assets/3D/Render4.png",
-      "w": 1080,
-      "h": 1920,
-      "alt": "Logo 3D for SOUTSHARQ",
-      "video": "https://www.instagram.com/tv/CaYH5bjPho7/"
-    }
-  },
-  {
     "project": "stories",
     "tags": [
       "Stories",
       "Music"
     ],
-    "title": "Husayen",
-    "sub": "Official story",
+    "title": "Official Stories",
+    // "sub": "Official story",
     "year": "",
     "image": {
       "src": "img/stories/husayen_story.jpg",
@@ -285,7 +263,7 @@ var CARDS = [
     "tags": [
       "Visualizer"
     ],
-    "title": "Snitch",
+    "title": "Collaboration",
     "sub": "Marwan Moussa",
     "year": "2022",
     "image": {
@@ -297,21 +275,6 @@ var CARDS = [
     }
   },
   {
-    "project": "posters",
-    "tags": [
-      "Posters"
-    ],
-    "title": "M-Town",
-    "sub": "Official poster",
-    "year": "",
-    "image": {
-      "src": "img/posters/mtown.webp",
-      "w": 1800,
-      "h": 1800,
-      "alt": "M-Town poster"
-    }
-  },
-  {
     "project": "backscreen",
     "tags": [
       "Live visuals",
@@ -320,55 +283,28 @@ var CARDS = [
     "title": "Backscreen",
     "sub": "Concert projections",
     "year": "",
-    "image": null
-  },
-  {
-    "project": "exhibitions",
-    "tags": [
-      "Exhibition"
-    ],
-    "title": "Exhibitions",
-    "sub": "Dubai and Cairo",
-    "year": "2021",
-    "image": {
-      "src": "assets/exhibition/exhibition1.jpg",
+    "image":  {
+      "src": "assets/3D/visual.png",
       "w": 750,
       "h": 858,
-      "alt": "Exhibition 01",
-      "cap": "Zeman Awwal Exhibition — Dubai Mall, 2021"
     }
   },
-  {
-    "project": "my-artworks",
-    "tags": [
-      "Artwork"
-    ],
-    "title": "Street Culture",
-    "sub": "Printed art",
-    "year": "",
-    "image": {
-      "src": "img/my-artworks/art-02.webp",
-      "w": 1024,
-      "h": 1024,
-      "alt": "Artwork 2"
-    }
-  },
-  {
-    "project": "social",
-    "tags": [
-      "Social media",
-      "Design"
-    ],
-    "title": "Social Media",
-    "sub": "Post design",
-    "year": "",
-    "image": {
-      "src": "img/social/01.png",
-      "w": 4500,
-      "h": 8000,
-      "alt": "Post 01"
-    }
-  }
+   {
+     "project": "exhibitions",
+     "tags": [
+       "Exhibition"
+     ],
+     "title": "Exhibitions",
+     "sub": "Dubai and Cairo",
+     "year": "2021",
+     "image": {
+      "src": "assets/exhibition/exhibition1.jpg",
+      "w": 750,
+       "h": 858,
+       "alt": "Exhibition 01",
+       "cap": "Zeman Awwal Exhibition — Dubai Mall, 2021"
+     }
+   }
 ];
 
 var PROJECTS = [
@@ -817,19 +753,19 @@ var WALL = [
     "alt": "Young Amr poster"
   },
   {
-    "src": "img/seniors/FrontALS.jpg",
+    "src": "assets/artworks/artwork8.jpg",
     "w": 4000,
     "h": 4000,
     "alt": "Seniors kit design 01"
   },
   {
-    "src": "img/seniors/BackGLS.jpg",
+    "src": "assets/artworks/artwork3.jpg",
     "w": 4000,
     "h": 4000,
     "alt": "Seniors kit design 05"
   },
   {
-    "src": "img/seniors/FrontMEIS.jpg",
+    "src": "assets/artworks/artwork7.jpeg",
     "w": 4000,
     "h": 4000,
     "alt": "Seniors kit design 08"
@@ -840,26 +776,26 @@ var WALL = [
     "h": 4000,
     "alt": "Seniors kit design 09"
   },
+  // {
+  //   "src": "img/seniors/FrontRLS.jpg",
+  //   "w": 4000,
+  //   "h": 4000,
+  //   "alt": "Seniors kit design 11"
+  // },
+  // {
+  //   "src": "img/seniors/polo.png",
+  //   "w": 4000,
+  //   "h": 4000,
+  //   "alt": "Seniors kit — polo"
+  // },
+  // {
+  //   "src": "img/seniors/senior-08.webp",
+  //   "w": 4000,
+  //   "h": 4000,
+  //   "alt": "Seniors kit — polo"
+  // },
   {
-    "src": "img/seniors/FrontRLS.jpg",
-    "w": 4000,
-    "h": 4000,
-    "alt": "Seniors kit design 11"
-  },
-  {
-    "src": "img/seniors/FrontESC.jpg",
-    "w": 4000,
-    "h": 4000,
-    "alt": "Seniors kit — polo"
-  },
-  {
-    "src": "img/seniors/BackESC.jpg",
-    "w": 4000,
-    "h": 4000,
-    "alt": "Seniors kit — polo"
-  },
-  {
-    "src": "assets/3D/Render4.png",
+    "src": "assets/social/01.png",
     "w": 1080,
     "h": 1920,
     "alt": "Logo 3D for SOUTSHARQ",
@@ -872,13 +808,13 @@ var WALL = [
     "alt": "Story poster"
   },
   {
-    "src": "img/stories/husayen_story.jpg",
+    "src": "assets/social/02.png",
     "w": 1080,
     "h": 1920,
     "alt": "Husayen story"
   },
   {
-    "src": "img/stories/young_amr_story.jpg",
+    "src": "img/stories/cairoke_story.png",
     "w": 1080,
     "h": 1920,
     "alt": "Young Amr story"
@@ -990,8 +926,16 @@ var WALL = [
     document.documentElement.setAttribute('data-theme', next);
     try { localStorage.setItem('theme', next); } catch (e) {}
   };
-  $('.menu').onclick = function () { $('.nav').classList.toggle('open'); };
-  $('.nav').addEventListener('click', function (e) { if (e.target.closest('a')) $('.nav').classList.remove('open'); });
+  $('.menu').onclick = function () {
+    var open = $('.nav').classList.toggle('open');
+    $('.menu').setAttribute('aria-expanded', open ? 'true' : 'false');
+  };
+  $('.nav').addEventListener('click', function (e) {
+    if (e.target.closest('a')) {
+      $('.nav').classList.remove('open');
+      $('.menu').setAttribute('aria-expanded', 'false');
+    }
+  });
 
   /* typed title */
   var h = $('#page-title'), text = h.textContent, n = 0;
